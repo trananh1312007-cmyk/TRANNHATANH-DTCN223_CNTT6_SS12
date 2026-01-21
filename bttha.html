@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-learning Dashboard</title>
+
+    <style>
+        /* ===== RESET ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #333;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+            color: #fff;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            display: flex;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar {
+            width: 240px;
+            background: #fff;
+            height: calc(100vh - 70px);
+            padding: 20px;
+        }
+
+        .user {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 70px;
+            height: 70px;
+            background: #0d6efd;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 10px;
+            margin-bottom: 8px;
+            color: #333;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover {
+            background: #e9f0ff;
+            color: #0d6efd;
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .welcome {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        /* ===== PROGRESS ===== */
+        .progress {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .progress-bar {
+            width: 180px;
+            height: 10px;
+            background: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 68%;
+            height: 100%;
+            background: #0d6efd;
+        }
+
+        /* ===== GRID ===== */
+        h3 {
+            margin-bottom: 15px;
+            color: #0d6efd;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+            padding: 8px;
+            background: #0d6efd;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .sidebar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">E-Learning</div>
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Khóa học</a>
+        <a href="#">Tiến độ</a>
+        <a href="#">Tài khoản</a>
+    </nav>
+</header>
+
+<div class="container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="user">
+            <div class="avatar"></div>
+            <h3>Tran Anh</h3>
+        </div>
+        <a href="#">📊 Dashboard</a>
+        <a href="#">📚 Khóa học</a>
+        <a href="#">📝 Bài tập</a>
+        <a href="#">⚙ Cài đặt</a>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+        <section class="welcome">
+            <div>
+                <h2>Chào mừng bạn quay lại 👋</h2>
+                <p>Tiến độ học tập của bạn</p>
+            </div>
+            <div class="progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span>68%</span>
+            </div>
+        </section>
+
+        <h3>Khóa học của bạn</h3>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://picsum.photos/400/200?1">
+                <div class="card-body">
+                    <h4>HTML & CSS</h4>
+                    <p>Cơ bản giao diện web</p>
+                    <a href="#" class="btn">Vào học</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?2">
+                <div class="card-body">
+                    <h4>JavaScript</h4>
+                    <p>Lập trình web động</p>
+                    <a href="#" class="btn">Vào học</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?3">
+                <div class="card-body">
+                    <h4>Responsive Web</h4>
+                    <p>Thiết kế đa thiết bị</p>
+                    <a href="#" class="btn">Vào học</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
